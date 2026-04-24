@@ -1,0 +1,22 @@
+
+/* Icon */
+.icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.link {
+    margin-right: 60px;
+    padding-right: 50px;
+}
+
+.icon-box i {
+    border: 1px solid #277;
+    border-radius: 50%;
+    color: #277;
+    padding: 18px;
+}
+
+.icon {
+    }
